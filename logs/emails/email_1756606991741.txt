@@ -1,0 +1,12 @@
+To: developer@localhost
+Subject: [ADS] ERROR: Implementation error: Multi-agent code review system - Part 2
+Date: 2025-08-31T02:23:11.741Z
+
+# Automated Development System Notification
+
+**Type**: ERROR
+**Message**: Implementation error: Multi-agent code review system - Part 2
+**Time**: 8/31/2025, 2:23:11 AM
+
+## Details
+- **error**: Claude Code is not available

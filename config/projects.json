@@ -1,0 +1,57 @@
+{
+  "projects": {
+    "current": {
+      "path": ".",
+      "name": "Current Project",
+      "type": "node",
+      "taskFolders": {
+        "feature_requests": "./server/tasks/feature-requests",
+        "bugs": "./server/tasks/bugs",
+        "improvements": "./server/tasks/improvements",
+        "completed": "./server/tasks/completed"
+      },
+      "buildCommands": {
+        "install": "npm install",
+        "test": "npm test",
+        "build": "npm run build",
+        "dev": "npm run dev",
+        "lint": "npm run lint"
+      },
+      "compatibility": {
+        "requiresSetup": false,
+        "hasTests": true,
+        "hasLinting": true
+      },
+      "status": "configured"
+    },
+    "meal-planner": {
+      "path": "/home/qtym/meal-planner",
+      "name": "meal-planner",
+      "type": "node",
+      "taskFolders": {
+        "feature_requests": "tasks/feature-requests",
+        "bugs": "tasks/bugs",
+        "improvements": "tasks/improvements",
+        "completed": "tasks/completed"
+      },
+      "buildCommands": {
+        "install": "npm install",
+        "test": "npm test",
+        "build": "npm run build",
+        "dev": "npm run dev",
+        "lint": "npm run lint"
+      },
+      "compatibility": {
+        "requiresSetup": true,
+        "hasTests": true,
+        "hasLinting": true,
+        "canAutoRun": true
+      },
+      "metadata": {
+        "isMealPlanner": true
+      },
+      "status": "ads-ready"
+    }
+  },
+  "activeProject": "meal-planner"
+}

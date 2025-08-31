@@ -1,0 +1,14 @@
+To: developer@localhost
+Subject: [ADS] TOKEN_LIMIT: Task implementation delayed due to token limits: Dark mode theme support
+Date: 2025-08-31T02:51:22.184Z
+
+# Automated Development System Notification
+
+**Type**: TOKEN_LIMIT
+**Message**: Task implementation delayed due to token limits: Dark mode theme support
+**Time**: 8/31/2025, 2:51:22 AM
+
+## Details
+- **reason**: hourly_limit
+- **wait_minutes**: 60
+- **estimated_tokens**: 2675

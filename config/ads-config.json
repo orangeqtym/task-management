@@ -1,0 +1,63 @@
+{
+  "task_folders": {
+    "feature_requests": "./server/tasks/feature-requests/",
+    "bugs": "./server/tasks/bugs/",
+    "improvements": "./server/tasks/improvements/",
+    "completed": "./server/tasks/completed/"
+  },
+  "complexity_weights": {
+    "implementation_effort": 0.4,
+    "risk_level": 0.3,
+    "testing_requirements": 0.2,
+    "user_impact": 0.1
+  },
+  "approval_thresholds": {
+    "auto_implement": 25,
+    "email_approval": 50,
+    "manual_only": 75
+  },
+  "claude_code_settings": {
+    "max_execution_time": 300,
+    "retry_attempts": 3,
+    "test_before_deploy": true
+  },
+  "task_slicing": {
+    "threshold": 30,
+    "max_depth": 3,
+    "min_task_size": 5
+  },
+  "task_creation": {
+    "daily_generation": true,
+    "generation_count": 5,
+    "auto_generation_threshold": 3,
+    "categories": ["user_experience", "automation", "integration", "performance", "analytics"]
+  },
+  "reviewers": [],
+  "cron_schedule": "*/15 9-17 * * 1-5",
+  "notifications": {
+    "email_enabled": true,
+    "webhook_url": null
+  },
+  "git": {
+    "auto_branch": true,
+    "branch_prefix": "ads/",
+    "auto_commit": false,
+    "create_pr": true,
+    "request_reviews": true,
+    "run_tests_before_pr": true,
+    "use_worktrees": true
+  },
+  "token_limits": {
+    "daily": 150000,
+    "hourly": 10000,
+    "rpm": 20,
+    "per_request": 4000,
+    "cooldown_minutes": 60,
+    "check_interval": 30000
+  },
+  "agents": {
+    "task_creator_enabled": true,
+    "task_slicer_enabled": true,
+    "multi_agent_review": false
+  }
+}

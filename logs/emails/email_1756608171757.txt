@@ -1,0 +1,14 @@
+To: developer@localhost
+Subject: [ADS] TOKEN_LIMIT: Task implementation delayed due to token limits: Multi-agent code review system - Part 1
+Date: 2025-08-31T02:42:51.757Z
+
+# Automated Development System Notification
+
+**Type**: TOKEN_LIMIT
+**Message**: Task implementation delayed due to token limits: Multi-agent code review system - Part 1
+**Time**: 8/31/2025, 2:42:51 AM
+
+## Details
+- **reason**: hourly_limit
+- **wait_minutes**: 60
+- **estimated_tokens**: 2631

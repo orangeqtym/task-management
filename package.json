@@ -1,0 +1,38 @@
+{
+  "name": "automated-development-system",
+  "version": "1.0.0",
+  "description": "Automated Development System (ADS) - Self-managing development pipeline",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "discover": "node src/cli/discover.js",
+    "project": "node src/cli/project.js",
+    "runner": "node src/runner.js"
+  },
+  "keywords": [
+    "automation",
+    "development",
+    "claude-code",
+    "ci-cd"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "chokidar": "^3.5.3",
+    "dotenv": "^17.2.1",
+    "express": "^4.18.2",
+    "fs-extra": "^11.2.0",
+    "gray-matter": "^4.0.3",
+    "marked": "^9.1.6",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.7",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.1"
+  }
+}
